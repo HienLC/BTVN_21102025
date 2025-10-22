@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản Lý Sinh Viên</title>
+    <link rel="stylesheet" href="qlsv_style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Quản lý SV</h1>
+
+        <form id="studentForm">
+            <div class="form-row">
+                <label for="tenSv">Tên sv:</label>
+                <input type="text" id="tenSv" required>
+            </div>
+
+            <div class="form-row">
+                <label for="namSinh">Năm sinh:</label>
+                <input type="date" id="namSinh" placeholder="dd/mm/yyyy" required>
+            </div>
+
+            <div class="form-row">
+                <label>Giới tính:</label>
+                <div class="input-group">
+                    <input type="radio" id="gioiTinhNam" name="gioiTinh" value="Nam" checked>
+                    <label for="gioiTinhNam">Nam</label>
+                    <input type="radio" id="gioiTinhNu" name="gioiTinh" value="Nữ">
+                    <label for="gioiTinhNu">Nữ</label>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <label>Môn học:</label>
+                <div class="input-group" id="monHocGroup">
+                    <input type="checkbox" id="monToan" name="monHoc" value="Toán" checked>
+                    <label for="monToan">Toán</label>
+                    <input type="checkbox" id="monLy" name="monHoc" value="Lý">
+                    <label for="monLy">Lý</label>
+                    <input type="checkbox" id="monHoa" name="monHoc" value="Hóa">
+                    <label for="monHoa">Hóa</label>
+                    <button type="button" class="add-btn" id="btnAddMonHoc">Thêm môn</button>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <label for="lop">Lớp:</label>
+                <div class="input-group">
+                    <select id="lopSelect" required>
+                        <option value="A">A</option>
+                        <option value="B">B</option>
+                        <option value="C">C</option>
+                    </select>
+                    <button type="button" class="add-btn" id="btnAddLop">Thêm lớp</button>
+                </div>
+            </div>
+
+            <button type="submit" id="btnThemSv">Thêm sinh viên</button>
+            <input type="hidden" id="editRowIndex">
+        </form>
+
+        <table id="studentTable">
+            <thead>
+                <tr>
+                    <th>Tên</th>
+                    <th>Lớp</th>
+                    <th>Năm sinh</th>
+                    <th>Giới tính</th>
+                    <th>Môn học</th>
+                    <th>Cập nhật</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="tenSv">Nguyễn Văn A</td>
+                    <td class="lop">A</td>
+                    <td class="namSinh" data-full-date="2001-10-20">20/10/2001</td>
+                    <td class="gioiTinh">Nam</td>
+                    <td class="monHoc" data-mon-values="Toán">Toán</td>
+                    <td class="actions">
+                        <button class="btn-action btn-sua">Sửa</button>
+                        <button class="btn-action btn-xoa">Xóa</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tenSv">Nguyễn Văn B</td>
+                    <td class="lop">B</td>
+                    <td class="namSinh" data-full-date="2004-04-21">21/04/2004</td>
+                    <td class="gioiTinh">Nữ</td>
+                    <td class="monHoc" data-mon-values="Lý">Lý</td>
+                    <td class="actions">
+                        <button class="btn-action btn-sua">Sửa</button>
+                        <button class="btn-action btn-xoa">Xóa</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="tenSv">Nguyễn Văn C</td>
+                    <td class="lop">C</td>
+                    <td class="namSinh" data-full-date="1993-05-10">10/05/1993</td>
+                    <td class="gioiTinh">Nam</td>
+                    <td class="monHoc" data-mon-values="Hóa">Hóa</td>
+                    <td class="actions">
+                        <button class="btn-action btn-sua">Sửa</button>
+                        <button class="btn-action btn-xoa">Xóa</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <script src="qlsv_script.js"></script>
+</body>
+
+</html>

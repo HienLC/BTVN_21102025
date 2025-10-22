@@ -1,0 +1,105 @@
+:root {
+    --bg-color: #2ecc71;
+    --primary-color: #27ae60;
+    --text-color: #333;
+    --white-color: #fff;
+    --link-color: #3498db;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: var(--bg-color);
+}
+
+.container {
+    width: 100%;
+    max-width: 380px;
+    background-color: var(--white-color);
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.login-header {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-align: center;
+    padding: 15px 0;
+    font-size: 1.3em;
+    font-weight: bold;
+}
+
+.login-form {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 8px 10px;
+    background-color: var(--white-color);
+}
+
+.input-group input {
+    flex-grow: 1;
+    border: none;
+    padding: 5px 10px;
+    outline: none;
+    font-size: 1em;
+}
+
+.input-group .icon-user,
+.input-group .icon-lock {
+    font-size: 1.2em;
+    margin-right: 10px;
+    color: var(--primary-color);
+}
+
+.forgot-password {
+    text-align: left;
+    color: #777;
+    text-decoration: none;
+    font-size: 0.9em;
+    margin-top: -5px;
+}
+
+.login-button {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    border: none;
+    padding: 12px;
+    font-size: 1.1em;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 5px;
+}
+
+.login-button:hover {
+    background-color: #2ecc71;
+}
+
+.signup-text {
+    text-align: center;
+    font-size: 0.9em;
+    color: var(--text-color);
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+
+.signup-link {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: bold;
+}
